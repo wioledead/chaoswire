@@ -1,0 +1,24 @@
+# Rust / Cargo
+target/
+**/*.rs.bk
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+*.local
+
+# Tauri generated artifacts & downloaded WinDivert binaries
+src-tauri/gen/
+src-tauri/windivert/*.dll
+src-tauri/windivert/*.sys
+src-tauri/windivert/*.lib
+
+# Logs & OS / IDE clutter
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
